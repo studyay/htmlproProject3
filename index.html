@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Profile + Timeline</title>
+
+<!-- 웹폰트 (선택) -->
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fastly.jsdelivr.net" />
+<link rel="stylesheet" href="main.css"/>
+</head>
+
+<body>
+  <div class="wrap">
+    <!-- Sidebar -->
+    <aside class="sidebar" aria-label="프로필 사이드바">
+
+        <button class="mode-toggle" id="modeToggle" aria-label="모드 전환">🌙</button>
+
+      <div class="avatar">
+        <img src="https://www.studiopeople.kr/common/img/default_profile.png" alt="프로필 사진" width="120" height="120" loading="lazy">
+      </div>
+      <h1 class="name">홍길동</h1>
+      <p class="role">웹디자인 · 프런트엔드 기초</p>
+
+      <div class="side-section">
+        <h3>Contact</h3>
+        <div class="info">
+          <div>이메일: <a href="mailto:you@example.com">you@example.com</a></div>
+          <div>포트폴리오: <a href="https://example.com" target="_blank" rel="noopener">example.com</a></div>
+          <div>인스타그램: <a href="https://instagram.com/yourid" target="_blank" rel="noopener">@yourid</a></div>
+        </div>
+      </div>
+
+      <div class="side-section">
+        <h3>Skills</h3>
+        <div class="skill">
+          <label>Affinity Designer</label>
+          <div class="bar"><i style="--val:100%"></i></div>
+        </div>
+        <div class="skill">
+          <label>Web design</label>
+          <div class="bar"><i style="--val:70%"></i></div>
+        </div>
+        <div class="skill">
+          <label>HTML</label>
+          <div class="bar"><i style="--val:80%"></i></div>
+        </div>
+        <div class="skill">
+          <label>CSS</label>
+          <div class="bar"><i style="--val:50%"></i></div>
+        </div>
+        <div class="skill">
+          <label>Javascript</label>
+          <div class="bar"><i style="--val:20%"></i></div>
+        </div>
+      </div>
+
+      <div class="side-section">
+        <h3>Links</h3>
+        <div class="info">
+          <a href="#about">소개로 이동</a>
+          <a href="#timeline">타임라인으로 이동</a>
+        </div>
+      </div>
+
+      <footer class="card" aria-label="푸터">
+        <p class="muted">© 2025 Your Name. All rights reserved.</p>
+      </footer>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <section id="about" class="card" aria-labelledby="about-title">
+        <h2 id="about-title">소개</h2>
+        <p class="lead">안녕하세요! HTML과 CSS로 깔끔한 레이아웃을 연습 중인 학생 포트폴리오입니다.</p>
+        <p class="muted">이 페이지는 “고정 사이드바 이력서 + 세로 타임라인” 패턴을 연습하기 위해 제작되었어요. 모바일에서는 한 컬럼, 화면이 넓어지면 좌측 사이드바가 고정되어 정보 탐색이 편해집니다.</p>
+      </section>
+
+      <section id="timeline" class="card" aria-labelledby="tl-title">
+        <h2 id="tl-title">타임라인</h2>
+        <p class="lead">학습 단계와 프로젝트 진행 흐름을 시각적으로 정리했어요.</p>
+
+        <div class="timeline" role="list">
+          <article class="t-item" role="listitem">
+            <div class="t-meta">2025.03 – 2025.04</div>
+            <h3 class="t-title">HTML 기초 완성</h3>
+            <p class="t-desc">시맨틱 태그, 링크·이미지, 섹션 구조를 익히고 나만의 간단한 랜딩 페이지를 제작했습니다.</p>
+          </article>
+
+          <article class="t-item" role="listitem">
+            <div class="t-meta">2025.05</div>
+            <h3 class="t-title">CSS 레이아웃 입문</h3>
+            <p class="t-desc">Flexbox로 헤더/메인/푸터 레이아웃을 구성하고, 반응형 간격과 폰트 크기를 <code>clamp()</code>로 조절했어요.</p>
+          </article>
+
+          <article class="t-item" role="listitem">
+            <div class="t-meta">2025.06</div>
+            <h3 class="t-title">프로젝트 카드 그리드</h3>
+            <p class="t-desc">카드형 프로젝트 리스트를 만들고 호버 이펙트와 그림자, 테두리 반경을 연습했습니다.</p>
+          </article>
+
+          <article class="t-item" role="listitem">
+            <div class="t-meta">2025.07 – 진행 중</div>
+            <h3 class="t-title">사이드바 + 타임라인 통합</h3>
+            <p class="t-desc">좌측 고정 사이드바와 우측 세로 타임라인을 결합해 정보 탐색성과 읽기 경험을 개선했습니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="next-title">
+        <h2 id="next-title">다음 목표</h2>
+        <ul>
+          <li>타임라인 항목을 더 늘려 스토리텔링 강화</li>
+          <li>접근성: 대비 확인, 링크 텍스트 개선</li>
+          <li>프린트용 스타일시트(선택)</li>
+        </ul>
+      </section>
+
+      
+    </main>
+  </div>
+
+   <script>
+    const toggleBtn = document.getElementById("modeToggle");
+    toggleBtn.addEventListener("click", () => {
+      document.body.classList.toggle("light");
+      // 이모지 변경
+      if(document.body.classList.contains("light")){
+        toggleBtn.textContent = "☀️";
+      } else {
+        toggleBtn.textContent = "🌙";
+      }
+    });
+  </script>
+</body>
+</html>
